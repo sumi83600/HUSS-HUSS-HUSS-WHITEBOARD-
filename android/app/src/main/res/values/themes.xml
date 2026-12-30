@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.HussWhiteboard" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FAF6EE</item>
+        <item name="android:navigationBarColor">#FAF6EE</item>
+        <item name="android:windowBackground">#FAF6EE</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

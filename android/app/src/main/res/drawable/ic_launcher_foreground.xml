@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sketchbook board -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#3C3630"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:pathData="M26,30 L82,28 L83,76 L25,78 Z" />
+    <!-- Soft lavender top highlight -->
+    <path
+        android:fillColor="#E3DCF2"
+        android:pathData="M34,38 L74,37 L74,47 L34,48 Z" />
+    <!-- Sketched tree diagram -->
+    <path
+        android:strokeColor="#625085"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,48 L41,62 M54,48 L67,62" />
+    <path
+        android:fillColor="#C7DCEB"
+        android:strokeColor="#3F6F8F"
+        android:strokeWidth="2.2"
+        android:pathData="M54,44 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#E4F0E5"
+        android:strokeColor="#4A7051"
+        android:strokeWidth="2.2"
+        android:pathData="M40,64 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#F9E8DF"
+        android:strokeColor="#B36143"
+        android:strokeWidth="2.2"
+        android:pathData="M68,64 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

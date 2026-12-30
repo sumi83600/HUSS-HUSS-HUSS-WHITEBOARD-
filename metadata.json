@@ -1,0 +1,6 @@
+{
+  "name": "HUSS HUSS HUSS WHITEBOARD",
+  "description": "An artistic hand-drawn AI whiteboard teacher that explains academic topics through animated pencil sketches, voice narration, uploaded notes, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
